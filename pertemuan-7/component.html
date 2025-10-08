@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bootstrap Components Example 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  </head>
+  <body class="p-4">
+    <!-- CARD -->
+    <div class="card mb-4" style="width: 18rem">
+      <img src="https://picsum.photos/300/200" class="card-img-top" alt="Random" />
+      <div class="card-body">
+        <h5 class="card-title">Contoh Card</h5>
+        <p class="card-text">Ini adalah contoh card dengan gambar, judul, dan teks singkat.</p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </div>
+
+    <!-- CAROUSEL -->
+    <div id="exampleCarousel" class="carousel slide mb-4" data-bs-ride="carousel" style="width: 500px">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://picsum.photos/500/200?random=1" class="d-block w-100" alt="Slide 1" />
+        </div>
+        <div class="carousel-item">
+          <img src="https://picsum.photos/500/200?random=2" class="d-block w-100" alt="Slide 2" />
+        </div>
+        <div class="carousel-item">
+          <img src="https://picsum.photos/500/200?random=3" class="d-block w-100" alt="Slide 3" />
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#exampleCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#exampleCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- COLLAPSE -->
+    <p>
+      <a class="btn btn-outline-primary" data-bs-toggle="collapse" href="#collapseExample" role="button"> Toggle Collapse </a>
+    </p>
+    <div class="collapse mb-4" id="collapseExample">
+      <div class="card card-body">Ini adalah contoh collapse. Konten ini bisa disembunyikan atau ditampilkan.</div>
+    </div>
+
+    <!-- DROPDOWN -->
+    <div class="dropdown mb-4">
+      <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">Dropdown button</button>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Action</a></li>
+        <li><a class="dropdown-item" href="#">Another action</a></li>
+        <li><hr class="dropdown-divider" /></li>
+        <li><a class="dropdown-item" href="#">Something else</a></li>
+      </ul>
+    </div>
+
+    <!-- LIST GROUP -->
+    <ul class="list-group mb-4" style="max-width: 300px">
+      <li class="list-group-item active">Active item</li>
+      <li class="list-group-item">Second item</li>
+      <li class="list-group-item">Third item</li>
+      <li class="list-group-item">Fourth item</li>
+    </ul>
+
+    <!-- MODAL TRIGGER -->
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">Launch Modal</button>
+
+    <!-- MODAL -->
+    <div class="modal fade" id="exampleModal" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Contoh Modal</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">Ini adalah isi modal. Bisa menampilkan form, teks, gambar, atau konten lain.</div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle (sudah termasuk Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

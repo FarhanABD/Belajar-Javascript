@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pemesanan Tiket Bioskop</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      .btn {
+        background: darkblue;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+      }
+      .btn:hover {
+        background: navy;
+      }
+      #ringkasan {
+        margin-top: 20px;
+        padding: 10px;
+        border: 1px solid #ccc;
+      }
+      #namaError {
+        color: red;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Form Pemesanan Tiket Bioskop</h2>
+
+    <label>Nama Pemesan:</label><br />
+    <input type="text" id="nama" placeholder="Masukkan nama" /><br />
+    <span id="namaError"></span>
+    <br /><br />
+
+    <label>Pilih Film:</label><br />
+    <select id="film">
+      <option value="Avengers">Avengers</option>
+      <option value="Spider-Man">Spider-Man</option>
+      <option value="Batman">Batman</option>
+    </select>
+    <br /><br />
+
+    <label>Jumlah Tiket:</label><br />
+    <input type="number" id="jumlah" value="1" min="1" max="10" />
+    <p id="totalHarga">Total: Rp 50.000</p>
+
+    <button class="btn" id="pesanBtn">Pesan Tiket</button>
+
+    <div id="ringkasan"></div>
+
+    <script>
+      const hargaTiket = 50000;
+
+      // Event onkeyup → validasi input nama
+      document.getElementById('nama').onkeyup = function () {
+        let nama = this.value.trim();
+        if (nama.length < 3) {
+          document.getElementById('namaError').innerText = 'Nama minimal 3 huruf!';
+        } else {
+          document.getElementById('namaError').innerText = '';
+        }
+      };
+
+      // Event onchange → update total harga
+      document.getElementById('jumlah').onchange = function () {
+        let jumlah = parseInt(this.value);
+        let total = jumlah * hargaTiket;
+        document.getElementById('totalHarga').innerText = 'Total: Rp ' + total.toLocaleString();
+      };
+
+      // Event onclick → tampilkan ringkasan pemesanan
+      document.getElementById('pesanBtn').onclick = function () {
+        let nama = document.getElementById('nama').value;
+        let film = document.getElementById('film').value;
+        let jumlah = document.getElementById('jumlah').value;
+        let total = jumlah * hargaTiket;
+
+        if (nama.length < 3) {
+          alert('Nama belum valid!');
+          return;
+        }
+
+        document.getElementById('ringkasan').innerHTML = `
+        <h3>Ringkasan Pesanan</h3>
+        <p>Nama: ${nama}</p>
+        <p>Film: ${film}</p>
+        <p>Jumlah Tiket: ${jumlah}</p>
+        <p>Total Bayar: Rp ${total.toLocaleString()}</p>
+      `;
+      };
+    </script>
+  </body>
+</html>

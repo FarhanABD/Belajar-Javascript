@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pertemuan 2 pemrograman web basic</title>
+    <link rel="stylesheet" href="pertemuan2.css" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background-color: #f4f4f4;
+        color: #333;
+        text-align: center;
+        padding-top: 100px;
+      }
+
+      h1 {
+        color: #0056b3;
+      }
+
+      p {
+        font-size: 1.1em;
+      }
+      .kotak {
+        width: 100px;
+        height: 100px;
+        background-color: lightgray;
+        margin: 10px;
+      }
+      button {
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        padding: 15px 25px;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 5px;
+      }
+
+      button:hover {
+        background-color: #45a049;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- contoh alert sederhana -->
+    <h2>Contoh Window Alert dengan HTML, CSS, dan JavaScript</h2>
+    <button onclick="tampilkanAlert()">Klik Saya</button>
+
+    <!-- <h1>Lihat Konsol Browser Anda!</h1>
+    <p>Buka konsol browser Anda (biasanya dengan menekan F12 atau klik kanan &gt; Inspect, lalu pilih tab "Console") untuk melihat outputnya.</p> -->
+
+    <!-- contoh penerapan Documents -->
+    <h1>Contoh Manipulasi dengan JavaScript</h1>
+
+    <div id="kontainer-utama">
+      <p id="paragraf-satu">Ini adalah paragraf pertama dengan ID unik.</p>
+      <p class="teks-info">Ini adalah paragraf dengan kelas "teks-info".</p>
+      <p class="teks-info">Ini adalah paragraf lain dengan kelas "teks-info".</p>
+      <h2 class="teks-info">Ini h2 teks info</h2>
+    </div>
+
+    <div>
+      <h2 id="header">Ini h2 header</h2>
+    </div>
+    <button id="tombolUbahTeks">Ubah Teks Paragraf ID</button>
+    <button id="tombolUbahWarna">Ubah Warna Paragraf Kelas</button>
+
+    <h3 id="judul">Kotak Warna</h3>
+    <div class="kotak"></div>
+    <div class="kotak"></div>
+
+    <button onclick="ubahWarna()">Ubah Warna</button>
+
+    <!-- contoh penerapan dom navigation -->
+    <div class="container-dom" id="myContainer">
+      <div class="item">Item 1</div>
+      <div class="item" id="selected">Item 2 (Selected)</div>
+      <div class="item">Item 3</div>
+    </div>
+
+    <button onclick="highlightParent()">Highlight Parent</button>
+    <button onclick="highlightNext()">Highlight Next</button>
+    <button onclick="highlightPrevious()">Highlight Previous</button>
+    <button onclick="highlightFirstChild()">Highlight First</button>
+    <button onclick="highlightLastChild()">Highlight Last</button>
+
+    <!-- Aritmatika kalukulator sederhana -->
+    <div class="calculator-container">
+      <h1>Kalkulator Sederhana</h1>
+
+      <div class="input-group">
+        <label for="angka1">Angka Pertama:</label>
+        <input type="number" id="angka1" value="0" />
+      </div>
+
+      <div class="input-group">
+        <label for="angka2">Angka Kedua:</label>
+        <input type="number" id="angka2" value="0" />
+      </div>
+
+      <div class="button-group">
+        <button id="tambah" class="operator-btn">+</button>
+        <button id="kurang" class="operator-btn">-</button>
+        <button id="kali" class="operator-btn">x</button>
+        <button id="bagi" class="operator-btn">/</button>
+      </div>
+
+      <div class="result-box">
+        <p>Hasil: <span id="hasil">0</span></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

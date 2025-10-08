@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contoh User Input</title>
+    <!-- Hubungkan file script.js -->
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h2>Form Input Sederhana</h2>
+    <!-- Input Nama -->
+    <label for="nama">Masukkan Nama:</label>
+    <input type="text" id="nama" placeholder="Tulis nama di sini" />
+    <button onclick="tampilkanNama()">Kirim</button>
+    <p id="hasil"></p>
+
+    <!-- Hitung Luas Persegi Panjang -->
+    <h2>Hitung Luas Persegi Panjang</h2>
+    <label for="panjang">Panjang Persegi Panjang (p):</label>
+    <input type="number" id="panjang" placeholder="Masukkan Panjang" />
+
+    <label for="lebar">Lebar Persegi Panjang (L):</label>
+    <input type="number" id="lebar" placeholder="Masukkan Lebar" />
+
+    <button onclick="hitungLuasPersegiPanjang()">Hitung Luas</button>
+    <p id="result"></p>
+
+    <!-- Cek Umur -->
+    <h2>Cek Umur</h2>
+    <label for="umur">Masukkan Umur:</label>
+    <input type="number" id="umur" placeholder="Contoh: 18" />
+    <button onclick="cekUmur()">Cek</button>
+    <p id="hasilUmur"></p>
+  </body>
+  <!-- If statenet 2 kondisi pengecekan sederhana -->
+  <h2>Form Login Sederhana</h2>
+
+  <label for="username">Username:</label>
+  <input type="text" id="username" placeholder="Masukkan Username" /><br /><br />
+
+  <label for="password">Password:</label>
+  <input type="password" id="password" placeholder="Masukkan Password" /><br /><br />
+
+  <button onclick="login()">Login</button>
+
+  <p id="hasilLogin"></p>
+  <!-- If statement dengan operator kompleks -->
+  <h2>Cek Diskon Belanja</h2>
+  <form id="formDiskon">
+    <label> <input type="checkbox" id="isMember" /> Apakah Anda Member? </label>
+    <label> <input type="checkbox" id="kantong" /> Apakah Anda Membawa Kantong? </label>
+    <br /><br />
+    <label for="totalBelanja">Total Belanja (Rp):</label>
+    <input type="number" id="totalBelanja" placeholder="Masukkan total belanja" />
+    <br /><br />
+    <button type="button" onclick="cekDiskon()">Cek Diskon</button>
+  </form>
+  <p id="hasilDiskon"></p>
+
+  <!-- Contoh for loop -->
+  <h2>Contoh For Loop</h2>
+  <button onclick="tampilAngka()">Tampilkan Angka 1-5</button>
+  <p id="hasilLoop"></p>
+
+  <!-- Contoh While Loop  -->
+  <h2>Kasir Sederhana</h2>
+  <p>Masukkan harga barang satu per satu. Ketik <strong>0</strong> jika selesai.</p>
+  <button onclick="hitungBelanja()">Hitung Total Belanja</button>
+  <!-- contoh do while sederhana -->
+  <h1>Contoh Do...While Loop Sederhana</h1>
+  <p id="hasilSederhana"></p>
+  <!-- Contoh Do While Loop tebak angka -->
+  <h2>Game Tebak Angka</h2>
+  <p>Program akan meminta tebakan hingga benar.</p>
+  <button onclick="tebakAngka()">Mulai Tebak</button>
+</html>

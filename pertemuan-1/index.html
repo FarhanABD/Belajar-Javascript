@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar Javascript</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 id="myH1">Belajar Javascript</h1>
+    <p id="myP">JavaScript adalah bahasa pemrograman yang terutama digunakan untuk pengembangan web.</p>
+
+    <label for="">Username</label>
+    <input id="my-input" /><br />
+    <button id="my-submit">Submit</button>
+
+    <!-- <script src="index.js"></script> -->
+    <script src="script.js"></script>
+    <!-- menerima user input -->
+
+    <!-- Penerapan const -->
+    <h2>Hitung Luas Lingkaran</h2>
+    <label for="radius">Jari-jari Lingkaran (r):</label>
+    <input type="number" id="radius" placeholder="Masukkan nilai jari-jari" />
+    <button onclick="hitungLuas()">Hitung Luas</button>
+    <p id="result"></p>
+
+    <!-- penerapan DOM Navigation -->
+    <ul id="fruits">
+      <li>apple</li>
+      <li>orange</li>
+      <li>banana</li>
+      <li>grape</li>
+    </ul>
+
+    <ul id="vegetable">
+      <li>Kangkung</li>
+      <li>Sawi</li>
+      <li>tomat</li>
+      <li>Buncis</li>
+    </ul>
+
+    <ul id="dessert">
+      <li>Pie</li>
+      <li>Kue sus</li>
+      <li>Kue coklat</li>
+      <li>pudding</li>
+    </ul>
+  </body>
+
+  <!-- Penerapan const -->
+  <h2>Hitung Luas Persegi Panjang</h2>
+
+  <label for="panjang">Panjang Persegi Panjang (p):</label>
+  <input type="number" id="panjang" placeholder="Masukkan Panjang" />
+
+  <label for="lebar">lebar Persegi Panjang (L):</label>
+  <input type="number" id="lebar" placeholder="Masukkan Lebar" />
+
+  <button onclick="hitungLuasPersegiPanjang()">Hitung Luas</button>
+  <p id="result"></p>
+
+  <!-- penerapan property checked -->
+  <label>
+    <input type="checkbox" id="myCheckbox" />
+    Setujui syarat dan ketentuan
+  </label>
+  <button onclick="checkStatus()">Periksa Status</button>
+
+  <!-- penerapan todo list -->
+  <div id="todo-list">
+    <h1>Todo List</h1>
+    <input type="text" id="todoInput" placeholder="Add a new task" />
+    <button onclick="addTodo()">Add Task</button>
+    <ul id="todoList"></ul>
+  </div>
+
+  <button onclick="showAlert()">Button Alert</button>
+</html>

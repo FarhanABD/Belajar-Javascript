@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contoh Event Handling</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      .kotak {
+        width: 200px;
+        height: 100px;
+        background: lightblue;
+        margin-top: 10px;
+        text-align: center;
+        line-height: 100px;
+      }
+      .highlight {
+        background: orange;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Contoh Event Handling di JavaScript</h2>
+
+    <!-- 1. onclick -->
+    <button onclick="klikTombol()">Klik Saya (onclick)</button>
+    <p id="pesanKlik"></p>
+
+    <!-- 2. onchange -->
+    <label>Pilih warna: </label>
+    <select id="pilihanWarna" onchange="ubahWarna()">
+      <option value="white">Putih</option>
+      <option value="yellow">Kuning</option>
+      <option value="lightgreen">Hijau</option>
+      <option value="red">Merah</option>
+    </select>
+    <div id="kotakWarna" class="kotak">Kotak Warna</div>
+
+    <!-- 3. onmouseover & onmouseout -->
+    <div id="hoverBox" class="kotak" onmouseover="hoverMasuk()" onmouseout="hoverKeluar()">Arahkan Mouse</div>
+
+    <!-- 4. onkeydown & onkeyup -->
+    <input type="text" id="inputTeks" placeholder="Ketik sesuatu..." onkeydown="tombolTekan()" onkeyup="tombolLepas()" />
+    <p id="statusKetik"></p>
+
+    <!-- 5. onload -->
+    <script>
+      window.onload = function () {
+        console.log('Halaman sudah selesai dimuat (onload)');
+        alert('Halaman siap digunakan!');
+      };
+
+      // Event Handler Functions
+      function klikTombol() {
+        document.getElementById('pesanKlik').innerText = 'Tombol sudah diklik!';
+      }
+
+      function ubahWarna() {
+        let warna = document.getElementById('pilihanWarna').value;
+        document.getElementById('kotakWarna').style.background = warna;
+      }
+
+      function hoverMasuk() {
+        document.getElementById('hoverBox').classList.add('highlight');
+        document.getElementById('hoverBox').innerText = 'Mouse Masuk ke box!';
+      }
+
+      function hoverKeluar() {
+        document.getElementById('hoverBox').classList.remove('highlight');
+        document.getElementById('hoverBox').innerText = 'Mouse Keluar dari Box';
+      }
+
+      function tombolTekan() {
+        document.getElementById('statusKetik').innerText = 'Tombol sedang ditekan...';
+      }
+
+      function tombolLepas() {
+        document.getElementById('statusKetik').innerText = 'Tombol dilepas!';
+      }
+    </script>
+  </body>
+</html>

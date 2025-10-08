@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contoh LocalStorage & SessionStorage</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  </head>
+  <body class="bg-light">
+    <div class="container py-5">
+      <h2 class="text-center mb-4">LocalStorage & SessionStorage</h2>
+
+      <div class="row g-3">
+        <!-- Form Input -->
+        <div class="col-md-6">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Simpan Data</h5>
+              <form id="userForm">
+                <div class="mb-3">
+                  <label for="nama" class="form-label">Nama</label>
+                  <input type="text" id="nama" class="form-control" placeholder="Masukkan nama anda" />
+                </div>
+                <button type="button" class="btn btn-primary" onclick="simpanLocal()">Simpan LocalStorage</button>
+                <button type="button" class="btn btn-secondary" onclick="simpanSession()">Simpan SessionStorage</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hasil -->
+        <div class="col-md-6">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Hasil Data</h5>
+              <p><strong>LocalStorage:</strong> <span id="hasilLocal">-</span></p>
+              <p><strong>SessionStorage:</strong> <span id="hasilSession">-</span></p>
+              <button class="btn btn-danger btn-sm" onclick="hapusSemua()">Hapus Semua</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Simpan ke LocalStorage
+      function simpanLocal() {
+        const nama = document.getElementById('nama').value;
+        localStorage.setItem('namaUser', nama);
+        tampilkanData();
+      }
+
+      // Simpan ke SessionStorage
+      function simpanSession() {
+        const nama = document.getElementById('nama').value;
+        sessionStorage.setItem('namaUser', nama);
+        tampilkanData();
+      }
+
+      // Tampilkan data dari kedua storage
+      function tampilkanData() {
+        document.getElementById('hasilLocal').innerText = localStorage.getItem('namaUser') || '-';
+        document.getElementById('hasilSession').innerText = sessionStorage.getItem('namaUser') || '-';
+      }
+
+      // Hapus semua data
+      function hapusSemua() {
+        localStorage.clear();
+        sessionStorage.clear();
+        tampilkanData();
+      }
+
+      // Tampilkan data saat pertama kali halaman dibuka
+      tampilkanData();
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

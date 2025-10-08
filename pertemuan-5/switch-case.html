@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pertemuan 5</title>
+  </head>
+  <body>
+    <h2>Contoh Switch Case di JavaScript</h2>
+    <div id="output"></div>
+
+    <script>
+      // Fungsi 1: Switch Case Sederhana
+      function contohHari() {
+        let hari = 'Minggu';
+        let bulan = 'Januari';
+        let pesan;
+        switch (hari + ' ' + bulan) {
+          case 'Senin Januari':
+            pesan = 'Awal minggu kerja di Januari';
+            break;
+          case 'Jumat Januari':
+            pesan = 'Akhir minggu kerja di Januari';
+            break;
+          case 'Sabtu Januari':
+          case 'Minggu Januari':
+            pesan = 'Akhir pekan / libur di Januari';
+            break;
+          default:
+            pesan = 'Hari biasa Di Januari';
+        }
+        return 'Contoh Hari → ' + pesan;
+      }
+
+      // Fungsi 2: Switch Case dengan Angka (Grade)
+      function contohNilai() {
+        let nilai = 85;
+        let grade;
+        switch (true) {
+          case nilai >= 90:
+            grade = 'A';
+            break;
+          case nilai >= 80:
+            grade = 'B';
+            break;
+          case nilai >= 70:
+            grade = 'C';
+            break;
+          case nilai >= 60:
+            grade = 'D';
+            break;
+          default:
+            grade = 'E';
+        }
+        return 'Contoh Nilai → Grade Anda: ' + grade;
+      }
+
+      // Fungsi 3: Switch Case Menu
+      function contohMenu() {
+        let pilihan = 2;
+        let pesan;
+        switch (pilihan) {
+          case 1:
+            pesan = 'Anda memilih Nasi Goreng';
+            break;
+          case 2:
+            pesan = 'Anda memilih Mie Ayam';
+            break;
+          case 3:
+            pesan = 'Anda memilih Soto Ayam';
+            break;
+          default:
+            pesan = 'Pilihan tidak tersedia';
+        }
+        return 'Contoh Menu → ' + pesan;
+      }
+
+      // Fungsi 4: Switch Case Browser
+      function contohBrowser() {
+        let browser = 'Firefox';
+        let pesan;
+        switch (browser) {
+          case 'Chrome':
+            pesan = 'Anda menggunakan Google Chrome';
+            break;
+          case 'Firefox':
+            pesan = 'Anda menggunakan Mozilla Firefox';
+            break;
+          case 'Edge':
+            pesan = 'Anda menggunakan Microsoft Edge';
+            break;
+          default:
+            pesan = 'Browser tidak dikenali';
+        }
+        return 'Contoh Browser → ' + pesan;
+      }
+
+      // Fungsi 5: Nested Switch (Kategori & Item)
+      function contohNested() {
+        let kategori = 'Minuman';
+        let item = 'Teh';
+        let pesan;
+
+        switch (kategori) {
+          case 'Makanan':
+            switch (item) {
+              // Case Pertama
+              case 'Nasi Goreng':
+                pesan = 'Harga Nasi Goreng Rp20.000';
+                break;
+              // Case Kedua
+              case 'Soto':
+                pesan = 'Harga Soto Rp15.000';
+                break;
+            }
+            break;
+
+          case 'Minuman':
+            switch (item) {
+              case 'Teh':
+                pesan = 'Harga Teh Rp5.000';
+                break;
+              case 'Kopi':
+                pesan = 'Harga Kopi Rp10.000';
+                break;
+              case 'Teh':
+                pesan = 'Harga Kopi Rp10.000';
+                break;
+            }
+            break;
+
+          default:
+            pesan = 'Kategori tidak dikenali';
+        }
+
+        return 'Contoh Nested → ' + pesan;
+      }
+
+      // Tampilkan semua hasil ke HTML
+      document.getElementById('output').innerHTML = `
+      <p>${contohHari()}</p>
+      <p>${contohNilai()}</p>
+      <p>${contohMenu()}</p>
+      <p>${contohBrowser()}</p>
+      <p>${contohNested()}</p>
+    `;
+    </script>
+  </body>
+</html>
